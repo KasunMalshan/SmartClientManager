@@ -1,0 +1,21 @@
+# .NET / Visual Studio build outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+
+# IDE local settings
+.vscode/
+
+# Encrypted runtime data exports
+*.enc
+SmartClientManager/Data/*.csv.enc
+SmartClientManager/Data/*.json.enc
+
+# OS files
+Thumbs.db
+.DS_Store
